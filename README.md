@@ -1,36 +1,56 @@
-<div align="center">
+# Shreya Baranwal
 
-<!-- ANIMATED HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:0a3d62,100:2ecc71&height=180&section=header&text=Shreya%20Baranwal&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Go%20Backend%20%7C%20Cloud%20%7C%20DevOps&descAlignY=58&descColor=2ecc71&animation=fadeIn" />
+Go backend engineer working on cloud infrastructure, DevOps and AI infrastructure. I build systems that survive beyond the happy path.
 
-<!-- TYPING SVG -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=2ECC71&center=true&vCenter=true&width=600&height=45&lines=Go+Backend+Developer+%F0%9F%90%B9;AWS+Certified+%E2%98%81%EF%B8%8F+%7C+Aspiring+DevOps+Engineer;Building+Scalable+Systems+%F0%9F%9A%80;AIOps+%7C+Platform+Engineering+%7C+AI+Infra;Public+Speaker+%F0%9F%8E%A4+%7C+Mentor+%7C+E-Cell+Lead" />
-</a>
+Maintainer of [Minder](https://github.com/mindersec/minder) (OpenSSF) and contributor to Kubernetes, with [<!--merged-total-->51<!--/merged-total--> merged pull requests](https://github.com/search?q=author%3Ashreyaabaranwal+is%3Apr+is%3Amerged+-user%3Ashreyaabaranwal&type=pullrequests) across cloud-native projects. 4x AWS Certified.
 
-<br/>
+## Open Source
 
-![Profile Views](https://komarev.com/ghpvc/?username=shreyaabaranwal&label=Profile+Views&color=2ecc71&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/shreyaabaranwal?label=Followers&style=for-the-badge&color=1e6091&labelColor=0d1117)
+**Minder (OpenSSF), Maintainer.** Built container image (OCI) support end to end, from the [design doc](https://github.com/mindersec/minder/pull/6978) to Quay.io and Docker Hub providers, `repo:tag` artifact identity and scheduled artifact rechecks. [<!--merged-minder-->38<!--/merged-minder--> merged PRs](https://github.com/mindersec/minder/pulls?q=is%3Apr+is%3Amerged+author%3Ashreyaabaranwal).
 
-</div>
+**Kubernetes.** Provisioned the [SQS interruption queue for Karpenter](https://github.com/kubernetes/kops/pull/18607) in kops, and fixed [resource listing in clusterctl](https://github.com/kubernetes-sigs/cluster-api/pull/14348) in Cluster API.
 
----
+**llm-d.** Built the inference coordinator's [Grafana dashboard](https://github.com/llm-d/llm-d/pull/2995) and [alerting rules](https://github.com/llm-d/llm-d/pull/2922), and fixed its error metrics.
 
-##  About Me
+Also contributed to [Kubeflow Trainer](https://github.com/kubeflow/trainer/pull/4200), [Knative](https://github.com/knative/func/pull/3913), [Zarf](https://github.com/zarf-dev/zarf/pull/5531), [gittuf](https://github.com/gittuf/gittuf/pull/1645) and [Cozystack](https://github.com/cozystack/cozystack/pull/3084).
 
--  **Go Backend Developer** | AWS Certified (AI + Cloud + CloudOps + Data Engineering)
--  **Interests:** Backend Systems · Cloud Infra · DevOps · AIOps · Platform Engineering
--  **Learning:** Golang · System Design · AI Infra
--  **4+ MUNs** as Public Speaker & Delegate
--  **Sponsorship Lead** @ E-Cell Club
--   Campus Ambassador @ IIT Bombay E-Cell
--  **AWS Cloud Club KIET** — DevOps Workshop & Bootcamp Lead
--  **Mentor** — guiding juniors in cloud & backend engineering
+## Projects
 
+**[GPO: Global Platform Orchestrator](https://github.com/shreyaabaranwal/THE-GLOBAL-ORCHESTRATOR)**<br/>
+An internal developer platform in Go covering deployment orchestration, GitOps, progressive delivery, observability and policy-as-code.<br/>
+Go, Kubernetes, ArgoCD, Flagger, Linkerd, Kyverno, Grafana, Next.js
 
----
+**[Nexus](https://github.com/shreyaabaranwal/Nexus)**<br/>
+A sandboxed runtime for executing AI-generated code, with policy enforcement, usage-based billing and observability.<br/>
+Go, Next.js, Docker, PostgreSQL, Redis, Kubernetes, Stripe
 
+**[ATLAS-OPS](https://github.com/shreyaabaranwal/ATLAS-OPS)**<br/>
+Cloud incident detection and automated remediation for AWS, with a trend-based policy engine, an approval gate and SQS-backed workers.<br/>
+Go, AWS, DynamoDB, SQS, Terraform, React
 
+**[PR Herder](https://github.com/shreyaabaranwal/PR-Herder)**<br/>
+A Slack agent that triages open-source pull requests, routes reviews and flags flaky CI. Built for the Slack Agent Builder Challenge.<br/>
+Go, PostgreSQL, Slack Block Kit, GitHub MCP Server, Ollama, Kubernetes
 
+## Certifications
 
+Verified badges on [Credly](https://www.credly.com/users/YOUR_CREDLY_USERNAME).
+
+- AWS Certified Developer – Associate
+- AWS Certified CloudOps Engineer – Associate
+- AWS Certified Cloud Practitioner
+- AWS Certified AI Practitioner
+- OpenSSF Scorecard (Linux Foundation, LFEL1006)
+
+## Beyond Code
+
+- Led DevOps and cloud workshops at AWS Cloud Club KIET
+- Mentor juniors in cloud and backend engineering
+- Sponsorship Lead, E-Cell KIET (E-Summit 2025)
+- Campus Ambassador, E-Cell IIT Bombay
+- Delegate at 4 Model UN conferences: IIT Delhi, NSUT, JIIT Noida, DTU
+- 9 hackathons (4 in-person, 5 online)
+
+## Connect
+
+[Email](mailto:shreyaabaranwal01@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shreya-baranwal-1103802a5) · [X](https://x.com/Shreyasher786) · [Hashnode](https://hashnode.com/@shreyabaranwal) · [Medium](https://medium.com/@shreyabaranwal517) · [Credly](https://www.credly.com/users/YOUR_CREDLY_USERNAME) · [Portfolio](https://shreyaabaranwal.me)
