@@ -31,7 +31,7 @@ Go, PostgreSQL, Slack Block Kit, GitHub MCP Server, Ollama, Kubernetes
 
 ### Certifications
 
-Verified badges on [Credly](https://www.credly.com/users/YOUR_CREDLY_USERNAME).
+Verified badges on [Credly](https://www.credly.com/users/shreya-baranwal.3957de04).
 
 - AWS Certified Developer – Associate
 - AWS Certified CloudOps Engineer – Associate
