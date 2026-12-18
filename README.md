@@ -50,4 +50,4 @@ Verified badges on [Credly](https://www.credly.com/users/YOUR_CREDLY_USERNAME).
 
 ### Connect
 
-[Email](mailto:shreyaabaranwal01@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shreya-baranwal-1103802a5) · [X](https://x.com/Shreyasher786) · [Hashnode](https://hashnode.com/@shreyabaranwal) · [Medium](https://medium.com/@shreyabaranwal517) · [Credly](https://www.credly.com/users/YOUR_CREDLY_USERNAME) · [Portfolio](https://shreyaabaranwal.me)
+[Email](mailto:shreyaabaranwal01@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shreya-baranwal-1103802a5) · [X](https://x.com/Shreyasher786) · [Hashnode](https://hashnode.com/@shreyabaranwal) · [Medium](https://medium.com/@shreyabaranwal517) · [Credly](https://www.credly.com/users/shreya-baranwal.3957de04) · [Portfolio](https://shreyaabaranwal.me)
